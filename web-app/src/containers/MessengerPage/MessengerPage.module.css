@@ -1,0 +1,64 @@
+.container {
+  padding: 32px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.search {
+  height: -moz-min-content;
+  height: min-content;
+}
+
+.explore {
+  display: flex;
+  height: 600px;
+  width: 500px;
+  padding: 24px 6px;
+  flex-direction: column;
+  align-items: center;
+  gap: 27px;
+  border: 1px solid #000;
+}
+@media only screen and (min-width: 320px) and (max-width: 480px) {
+  .explore {
+    width: 350px;
+  }
+}
+@media only screen and (min-width: 480px) and (max-width: 768px) {
+  .explore {
+    width: 400px;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 992px) {
+  .explore {
+    width: 600px;
+  }
+}
+
+.chat {
+  display: flex;
+  height: 600px;
+  width: 800px;
+  padding: 24px 6px;
+  flex-direction: column;
+  align-items: center;
+  gap: 27px;
+  border: 1px solid #000;
+  overflow-y: visible;
+}
+@media only screen and (min-width: 320px) and (max-width: 480px) {
+  .chat {
+    width: 350px;
+  }
+}
+@media only screen and (min-width: 480px) and (max-width: 768px) {
+  .chat {
+    width: 400px;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 992px) {
+  .chat {
+    width: 600px;
+  }
+}

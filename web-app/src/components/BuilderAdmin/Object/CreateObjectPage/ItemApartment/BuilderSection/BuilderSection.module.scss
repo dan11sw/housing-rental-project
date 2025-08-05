@@ -1,0 +1,99 @@
+@import "../../../../../../styles/colors";
+@import "../../../../../../styles/devices";
+
+.container {
+    width: 300px;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: 36px;
+
+    span {
+        margin-top: 10px;
+    }
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    height: 60%;
+
+    @include media-property(align-items, center);
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    border-radius: 100px;
+}
+
+.link {
+    @include media-font-size(16px);
+
+    color: var($gray_1, #424041);
+    font-family: Futura PT;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 450;
+    line-height: 150%;
+    letter-spacing: 0.9px;
+    cursor: pointer;
+
+    transition: all 0.5s;
+
+    &:hover {
+        color: rgb(66, 66, 186);
+    }
+}
+
+.phone {
+    margin-top: 7px;
+    display: flex;
+    width: 200px;
+    height: 30px;
+    padding: 16px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+
+    border-radius: 8px;
+    border: 0px solid var($gray_1, #424041);
+    background: var(--green, #BB2649);
+
+    cursor: pointer;
+
+    transition: background 0.4s ease;
+
+    &:hover {
+        background-color: rgb(42, 42, 136);
+    }
+
+    span {
+        margin-top: 0px;
+        color: #F8F8F8;
+        font-family: Futura PT;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 150%;
+        letter-spacing: 0.88px;
+    }
+}
+
+.date {
+    color: var($gray_1, #424041);
+    font-family: Futura PT;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    letter-spacing: 0.88px;
+    align-self: flex-end;
+}

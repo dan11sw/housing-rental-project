@@ -1,0 +1,8 @@
+.env
+config/config.yml
+config/client_secret.json
+database
+docs
+logs
+public
+Makefile

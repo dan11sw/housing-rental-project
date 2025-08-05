@@ -1,0 +1,50 @@
+@import "../../../../../styles/devices";
+
+.container {
+    margin-top: 16px;
+    padding: 8px;
+    width: 100%;
+    height: max-content;
+
+    border-radius: 8px;
+    background: var(--white-1, #F8F8F8);
+    box-shadow: 0px 2px 10px 0px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(4px);
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @media only screen and (max-width: 1000px) {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 90%;
+    }
+}
+
+.controlsWrapper {
+    display: flex;
+    flex-direction: column;
+    height: max-content;
+    align-items: flex-end;
+}
+
+.controls {
+    display: flex;
+    flex-direction: row;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    @media only screen and (max-width: 1000px) {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+    }
+}

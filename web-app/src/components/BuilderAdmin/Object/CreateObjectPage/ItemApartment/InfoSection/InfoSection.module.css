@@ -1,0 +1,28 @@
+.container {
+  margin-left: 31px;
+  margin-right: 31px;
+  height: -moz-max-content;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 50%;
+  gap: 16px;
+}
+.container div {
+  display: flex;
+  flex-direction: column;
+}
+.container div h1 {
+  margin-top: 0;
+  color: var(#424041, #424041);
+  font-family: Futura PT;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 450;
+  line-height: normal;
+}
+
+.title {
+  color: rgb(46, 46, 237);
+}

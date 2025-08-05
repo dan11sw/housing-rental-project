@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AACA,AAAA,SAAS,CAAC;EACN,QAAQ,EAAE,MAAM;CACnB",
+    "sources": [
+        "useDisableHtmlScroll.module.scss"
+    ],
+    "names": [],
+    "file": "useDisableHtmlScroll.module.css"
+}

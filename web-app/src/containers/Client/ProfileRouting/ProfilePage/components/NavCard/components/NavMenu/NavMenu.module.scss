@@ -1,0 +1,41 @@
+
+@use '../../../../../../../../styles/common';
+
+
+.navMenu {
+  * { @extend .reset }
+  display: contents;
+  
+  .navListItem {
+    width: 100%; height: 43px;
+    padding-left: 8px;
+    padding-right: 8px;
+    @extend .rowWrap;
+    align-items: center;
+    gap: 8px 16px;
+    border-radius: 8px;
+    transition: background-color 300ms linear;
+    
+    &:hover {
+      background: #DCDCDC;
+      cursor: pointer;
+    }
+  }
+  a[class~=active] .navListItem {
+    background: #DCDCDC;
+  }
+  .navTitle {
+    font: 500 18px/150% 'Futura PT';
+    letter-spacing: 0.05em;
+    color: #171717;
+  }
+  .exit {
+    @extend .navTitle;
+    width: fit-content;
+    @extend .underborderOnHover;
+    &:hover::after{
+      border-color: #171717;
+    }
+    cursor: pointer;
+  }
+}

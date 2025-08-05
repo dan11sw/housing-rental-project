@@ -1,0 +1,30 @@
+@use '../../../styles/common';
+
+.container {
+    * {
+        @extend .reset
+    }
+
+    @extend .pageElement;
+
+    height: max-content;
+    margin-top: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.customSwiper {
+    width: 100%;
+    height: max-content;
+}
+
+.controls {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+    align-self: flex-end;
+    margin-bottom: 16px;
+}

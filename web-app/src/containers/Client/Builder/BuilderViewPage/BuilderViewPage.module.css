@@ -1,0 +1,127 @@
+@charset "UTF-8";
+/* Основной flex контайнер*/
+.flex-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 64px;
+  margin-right: 64px;
+  margin-top: 32px;
+  gap: 20px;
+  /* Выбираем вторую строку родительского контейнера и позиционируем его относительно самого себя*/
+  /* Описание медиазапроса для мобильных устройств */
+}
+.flex-container .flex-item:nth-child(2) {
+  gap: 0.5px;
+  align-self: stretch;
+}
+.flex-container .flex-item:last-child {
+  align-items: flex-end;
+}
+@media screen and (max-width: 768px) {
+  .flex-container {
+    /* Центрирование всей колонки по центру*/
+    align-items: center;
+    gap: 40px;
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .flex-container .flex-item:last-child {
+    align-items: flex-end;
+    gap: 60px;
+  }
+  .flex-container .flex-item:nth-child(2) {
+    gap: 40px;
+    align-self: center;
+  }
+}
+
+/* Дочерний элемент контейнера flex-container */
+.flex-item {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+@media screen and (max-width: 768px) {
+  .flex-item {
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+  }
+}
+
+/* Стиль для текста */
+.span-text {
+  font-family: "Futura PT";
+  font-style: normal;
+  font-weight: 450;
+  font-size: 36px;
+  line-height: 46px;
+  letter-spacing: 0.05em;
+  text-align: center;
+  color: var(--black);
+}
+
+.img {
+  width: 18em;
+  height: 15em;
+}
+
+.controlContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.controlContainer .controlLabel {
+  font-family: "Futura PT";
+  font-style: normal;
+  font-weight: 450;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0.05em;
+  color: var(--gray);
+  /* Автоперенос слов */
+  word-wrap: break-word;
+}
+.controlContainer .controlInput {
+  font-family: "Futura PT";
+  font-style: normal;
+  font-weight: 450;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0.05em;
+  display: flex;
+  gap: 10px;
+  border: none;
+  height: 48px;
+  background-color: transparent;
+  outline: none;
+}
+.controlContainer .controlTextarea {
+  font-family: "Futura PT";
+  font-style: normal;
+  font-weight: 450;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0.05em;
+  resize: none;
+  width: 300px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 2px;
+  border: none;
+  background-color: transparent;
+  outline: none;
+}
+.controlContainer .controlText {
+  width: 300px;
+  word-break: break-all;
+  font-family: "Futura PT";
+  font-style: normal;
+  font-weight: 450;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0.05em;
+}

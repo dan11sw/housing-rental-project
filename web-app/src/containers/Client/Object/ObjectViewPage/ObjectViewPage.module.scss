@@ -1,0 +1,155 @@
+@import '../../../../styles/default';
+@import '../../../../styles/devices';
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    @media only screen and (min-width: 320px) and (max-width: 480px) {
+        justify-content: center;
+        align-items: center;
+    }
+
+    @media only screen and (min-width: 480px) and (max-width: 768px) {
+        justify-content: center;
+        align-items: center;
+    }
+
+    @media only screen and (min-width: 768px) and (max-width: 992px) {
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.block {
+    margin-left: 2em;
+    margin-right: 2em;
+    margin-top: 4em;
+
+    @media screen and (max-width: 768px) {
+        display: grid;
+        justify-content: center;
+        justify-items: center;
+        align-items: center;
+    }
+}
+
+.block__item-element__img {
+    display: grid;
+    grid-auto-flow: column;
+
+    margin-top: 32px;
+
+    @media screen and (max-width: 768px) {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.block__item__column {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+
+    @media screen and (max-width: 768px) {
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+}
+
+.block__item-element {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 32px;
+    margin-top: 32px;
+
+    @media screen and (max-width: 768px) {
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.element__row {
+    display: flex;
+    flex-direction: column;
+    width: 18em;
+
+    span {
+        align-self: flex-end;
+    }
+}
+
+.element__input__column {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 32px;
+    margin-bottom: 32px;
+    gap: 32px;
+    flex-wrap: wrap;
+
+    @media screen and (max-width: 768px) {
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.block__item-element__row {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 18em;
+
+    margin-top: 32px;
+}
+
+.item-element__content {
+    display: grid;
+    grid-auto-flow: row;
+}
+
+.template-input-btn {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 64px;
+    width: max-content;
+    margin-top: 8px;
+}
+
+.title {
+    @include default-font;
+    font-weight: bold;
+    font-size: 21px;
+}
+
+.reference {
+    @include default-font;
+    font-size: 24px;
+}
+
+.blockTitle {
+    font-family: "Futura PT";
+    font-style: normal;
+    font-weight: 450;
+    font-size: 36px;
+    line-height: 46px;
+    color: var(--black);
+    word-wrap: break-word;
+    width: max-content;
+
+    @include media-property(font-size, 30px);
+}

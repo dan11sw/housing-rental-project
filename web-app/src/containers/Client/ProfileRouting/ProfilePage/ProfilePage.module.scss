@@ -1,0 +1,26 @@
+
+@use '../../../../styles/common';
+
+
+
+.page {
+  * { @extend .reset }
+  width: 100%;
+  background: #F8F8F8;
+  @extend .col;
+  align-items: center;
+}
+.pageElement {
+  width: clamp(200px, 100%, 1920px);
+  padding: 0 64px 0 64px;
+  @media (max-width: 900px) {
+    padding: 0 16px 0 16px;
+  }
+}
+
+
+.cards {
+  @extend .rowWrap;
+  gap: 64px 124px;
+  align-items: start;
+}

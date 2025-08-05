@@ -1,0 +1,36 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 32px;
+    gap: 32px;
+
+    @media only screen and (min-width: 320px) and (max-width: 480px) {
+        gap: 48px;
+    }
+
+    @media only screen and (min-width: 480px) and (max-width: 768px) {
+        gap: 48px;
+    }
+}
+
+.btnMore {
+    margin-top: 32px;
+    margin-bottom: 32px;
+    text-align: center;
+    font-family: Futura PT;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 450;
+    line-height: normal;
+    letter-spacing: 1.2px;
+
+    cursor: pointer;
+
+    transition: all 0.5s;
+
+    &:hover {
+        color: rgb(66, 66, 186);
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "",
+    "sources": [
+        "BuilderItem.module.scss"
+    ],
+    "names": [],
+    "file": "BuilderItem.module.css"
+}

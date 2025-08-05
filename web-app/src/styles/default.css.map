@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "mappings": "AAEA,AAAA,IAAI,CAAC;EACD,KAAK,EAAE,qBAAqB;EAC5B,WAAW,EAAE,SAAS;EACtB,SAAS,EAAE,IAAI;EACf,UAAU,EAAE,MAAM;EAClB,WAAW,EAAE,GAAG;EAChB,WAAW,EAAE,IAAI;EACjB,cAAc,EAAE,KAAK;CACxB",
+    "sources": [
+        "default.scss",
+        "colors.scss"
+    ],
+    "names": [],
+    "file": "default.css"
+}

@@ -1,0 +1,22 @@
+.map-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.map-wrapper img {
+  cursor: pointer;
+}
+
+.block-coord {
+  display: -ms-grid;
+  display: grid;
+  grid-auto-flow: column;
+}
+
+.block-btn {
+  display: -ms-grid;
+  display: grid;
+  grid-auto-flow: column;
+  margin-top: 16px;
+}
+/*# sourceMappingURL=MapSelectObject.module.css.map */

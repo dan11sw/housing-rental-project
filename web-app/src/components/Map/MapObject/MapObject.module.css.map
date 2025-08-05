@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,WAAW,CAAC;EACR,OAAO,EAAE,MAAM;EACf,eAAe,EAAE,QAAQ;EACzB,WAAW,EAAE,QAAQ;EACrB,gBAAgB,EAAE,OAAO;EACzB,aAAa,EAAE,KAAK;EACpB,MAAM,EAAE,MAAM;EACd,KAAK,EAAE,MAAM;CAChB",
+    "sources": [
+        "MapObject.module.scss"
+    ],
+    "names": [],
+    "file": "MapObject.module.css"
+}

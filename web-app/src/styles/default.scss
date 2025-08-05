@@ -1,0 +1,21 @@
+@import "./colors";
+
+span {
+    color: var($gray_1, #424041);
+    font-family: Futura PT;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 450;
+    line-height: 150%;
+    letter-spacing: 0.9px;
+}
+
+@mixin default-font {
+    color: var($gray_1, #424041);
+    font-family: Futura PT;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 450;
+    line-height: 150%;
+    letter-spacing: 0.9px;
+}

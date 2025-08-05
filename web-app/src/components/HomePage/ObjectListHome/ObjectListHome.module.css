@@ -1,0 +1,98 @@
+.reset, .container *, .allDefault {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.allDefault {
+  all: unset;
+}
+
+.row {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.rowWrap {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.col {
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.center {
+  display: grid;
+  place-items: center;
+}
+
+.centerText {
+  text-align: center;
+}
+
+.centerStart {
+  display: grid;
+  place-items: center start;
+}
+
+.abs, .underborderOnHover:hover::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.pageElement, .container {
+  width: clamp(400px, 100%, 1920px);
+  padding: 0 64px 0 64px;
+}
+@media (max-width: 900px) {
+  .pageElement, .container {
+    padding: 0 16px 0 16px;
+  }
+}
+
+.hideScrollbar {
+  scrollbar-width: none;
+}
+.hideScrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.noScroll {
+  overflow: hidden;
+}
+
+.underborderOnHover {
+  position: relative;
+}
+.underborderOnHover:hover::after {
+  bottom: -2px;
+  content: "";
+  border-bottom: 2px solid #8B8B8B;
+}
+
+.container {
+  height: -moz-max-content;
+  height: max-content;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.customSwiper {
+  width: 100%;
+  height: -moz-max-content;
+  height: max-content;
+}
+
+.controls {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-self: flex-end;
+  margin-bottom: 16px;
+}

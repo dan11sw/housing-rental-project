@@ -1,0 +1,176 @@
+
+@use 'src/styles/common';
+
+
+
+.frame {
+  * { @extend .reset }
+  max-width: 402px; width: 100%;
+  //height: 379px;
+  aspect-ratio: 402 / 379;
+  background: #F8F8F8;
+  border: 1px solid #424041;
+  border-radius: 4px;
+  display: grid;
+  grid: 'image' auto
+        'text'  1fr / auto;
+  
+  .borderBox {
+    grid-area: image;
+    width: 100%; height: fit-content;
+    border: 1px solid #F8F8F8;
+    border-radius: 3px 3px 0px 0px;
+    border-bottom: none;
+    overflow: hidden;
+    display: grid;
+    grid: 'image';
+    
+    .imagesFrame {
+      grid-area: image;
+      width: 100%;
+      //height: fit-content;
+      aspect-ratio: 398 / 240;
+      display: flex;
+      overflow: auto;
+      @extend .hideScrollbar;
+      
+      .contentContainer {
+        width: fit-content; height: 100%;
+        display: flex;
+        
+        .imageContainer {
+          //width: 398px;
+          aspect-ratio: 398 / 240;
+          height: 100%;
+          position: relative;
+          
+          .imageBgc {
+            @extend .abs;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            object-position: center;
+          }
+          .blur {
+            @extend .abs;
+            backdrop-filter: blur(4px);
+            background: transparent;
+          }
+          .image {
+            @extend .abs; top: unset;
+            width: 100%; height: 100%;
+            object-fit: contain;
+            object-position: center;
+          }
+        }
+      }
+    }
+    .controlElementsContainer {
+      grid-area: image;
+      display: grid;
+      /*grid: 'left   .      right ' 1fr
+            'scroll scroll scroll'
+            / 20% 1fr 20% ;*/
+      grid: 'tl t tr'
+              'l  c r ' 1fr
+              'bl b br'
+            / auto 1fr auto;
+      z-index: 1;
+      
+      .scroll {
+        grid-area: b / bl / b / br;
+        place-self: end stretch;
+        padding-right: 40px;
+        padding-left: 40px;
+        
+        /*[id$=thumb-box]{
+            padding: 2px 3px;
+        }
+        [id$=thumb]{
+            background: rgba(0,0,0,0.5);
+        }*/
+      }
+      
+      .menuBtn {
+        grid-area: tr;
+        place-self: start end;
+        height: 22px;
+        width: 38px;
+        cursor: pointer;
+        @extend .center;
+        
+        .menuBtnIcon {
+          width: 22px;
+        }
+      }
+      
+      
+      /*.arrowLeftBox {
+          grid-area: left / left / scroll / left;
+          place-self: stretch;
+          background: #DEDEDE77;
+          z-index: 1;
+          @extend .center;
+          pointer-events: none;
+       }
+      .arrowBoxRight {
+          @extend .arrowLeftBox;
+          grid-area: right / right / scroll / right;
+      }*/
+    }
+    .logo {
+      grid-area: image;
+      place-self: start;
+      width: auto; height: 32px;
+      z-index: 2;
+    }
+  }
+  .text {
+    grid-area: text;
+    width: 100%; height: 100%;
+    display: grid;
+    grid: 'name name'
+              'addr addr'
+              'cnt  date';
+    
+    .name {
+      grid-area: name;
+      place-self: start;
+      margin-top: 12px;
+      margin-left: 8px;
+      margin-right: 8px;
+      font: 500 24px/129% 'Futura PT';
+      letter-spacing: 0.05em;
+      color: black;
+    }
+    .addr {
+      grid-area: addr;
+      place-self: start end;
+      margin-top: 8px;
+      margin-left: 8px;
+      margin-right: 8px;
+      font: 400 16px/150% 'Futura PT';
+      letter-spacing: 0.055em;
+      color: #8B8B8B;
+    }
+    .cnt {
+      grid-area: cnt;
+      place-self: end start;
+      margin-top: 8px;
+      margin-left: 8px;
+      margin-bottom: 8px;
+      font: 500 18px/150% 'Futura PT';
+      letter-spacing: 0.05em;
+      color: #424041;
+    }
+    .date {
+      grid-area: date;
+      place-self: end end;
+      margin: 8px 8px 8px 24px;
+      font: 500 24px/129% 'Futura PT';
+      letter-spacing: 0.05em;
+      color: black;
+    }
+  }
+}
+
+

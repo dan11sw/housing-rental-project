@@ -1,0 +1,91 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    width: 100%;
+    padding: 24px;
+    align-items: center;
+    justify-content: space-between;
+    transition: background 0.5s;
+    border-radius: 2px;
+
+    &:hover {
+        cursor: pointer;
+        background-color: rgb(230, 230, 255);
+    }
+
+    min-height: 128px;
+
+    @media only screen and (min-width: 320px) and (max-width: 480px) {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        padding: 4px;
+        width: 50%;
+    }
+
+    @media only screen and (min-width: 480px) and (max-width: 768px) {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        padding: 4px;
+        width: 50%;
+    }
+
+    @media only screen and (min-width: 768px) and (max-width: 992px) {
+        gap: 16px;
+        padding: 12px;
+    }
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+}
+
+.itemTitle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    width: 100px;
+}
+
+.itemDescription {
+    width: 500px;
+    word-break: break-all;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media only screen and (min-width: 320px) and (max-width: 480px) {
+        width: 90%;
+    }
+
+    @media only screen and (min-width: 480px) and (max-width: 768px) {
+        width: 90%;
+    }
+}
+
+.itemObjects {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+}
+
+.img {
+    width: 70px;
+    height: 70px;
+}
+
+.description {
+    font-size: 16px;
+}
